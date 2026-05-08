@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Sederhana</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #F4F4F4;
+            padding-bottom: 60px; /* Memberi ruang agar konten tidak tertutup footer */
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #444; /* Warna sedikit berbeda agar terlihat */
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 10px;
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 20px;
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        button {
+            padding: 10px 15px;
+            background: #284745;
+            color: white; 
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    
+    </style>
+</head>
+<body>
+
+<header>  <!--bagian atas-->
+    <h1>Website 1 File</h1>
+    <p>HTML + CSS + JAVASCRIPT DALAM SATU FILE</p>
+</header>
+
+<nav> <!--menu--> 
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main> <!--konten utama-->
+    <section id="home">
+        <h2>Home</h2>
+        <p>Ini adalah halaman utama website sederhana.</p>
+        <button onclick="tampilkanPesan()">Klik Saya</button>
+    </section>
+
+    <section id="about"> <!--membagi halaman-->
+        <h2>About</h2>
+        <p>Website ini dibuat untuk mendemonstrasikan penggabungan HTML, CSS, dan JS.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+   
+        <form onsubmit="kirimForm(event)">
+            <label for="nama">Nama:</label><br>
+            <input type="text" id="nama" placeholder="Masukkan nama Anda" required><br><br>
+            <button type="submit">Kirim</button>
+        </form>  
+    </section>
+</main>
+
+<footer> <!--bagian copyright-->
+    <p>&copy; 2026 Website Sederhana</p>
+</footer>
+
+<script>
+    function tampilkanPesan() {
+        alert("Halo, ini JavaScript dalam satu file!");
+    }
+
+  
+    function kirimForm(event) {
+        event.preventDefault();
+        const nama = document.getElementById('nama').value;
+        alert("Terima kasih, " + nama + "! Pesan Anda telah diterima.");
+    }
+</script>
+
+</body>
+</html>
